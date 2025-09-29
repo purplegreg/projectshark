@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: navy;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.banner {
+    padding: 10px;
+    background-color: navy;
+    height: 90px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav {
+    padding: 15px;
+    display: flex;
+    gap: 70px;
+    margin-left: 80px;
+}
+
+.nav a:hover {
+    color: gray;
+}
+
+.front {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 170px;
+    font-size: 50px;
+}
+
+.front p{
+    font-size: 25px;
+}
+
+.front h1{
+    font-size: 180px;
+}
+
+#about {
+    padding: 20px;
+    margin-top: 300px;
+}
+
+.about h2:nth-child(1) {
+    font-size: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.about h2:nth-child(2) {
+    font-size: 160px;
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+
+.about p {
+
+    margin-top: -300px;
+    width:550px;
+}
+
+
+#meet {
+    padding: 15px;
+    margin-top: 500px;
+    margin-bottom: 250px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+}
+
+.shark a {
+    color: white;
+    text-decoration: none;
+}
+
+.shark a:hover {
+    color: grey;
+}
+
+#meet h2:nth-child(1) {
+    font-size: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.shark {
+    padding: 15px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 190px;
+} 
+
+#matter {
+    padding: 20px;
+    margin-bottom: 300px;
+}
+
+.matter h2:nth-child(1) {
+    font-size: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.matter h2:nth-child(2) {
+    font-size: 120px;
+    margin-top: -15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.matter h2:nth-child(3) {
+    font-size: 120px;
+    margin-top: -15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#join {
+    padding: 20px;
+    margin-bottom: 500px;
+}
+
+.join h2{
+    font-size: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.join p{
+    width: 450px;
+    margin-top: 20px;
+}
+
+#whitetip {
+    background-color: navy;
+    color: white;
+}
+
+.white {
+    padding: 20px;
+}
+
+.white h2{
+    font-size: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#hammer {
+    background-color: navy;
+    color: white;
+}
+
+.hammer {
+    padding: 20px;
+}
+
+.hammer h2{
+    font-size: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#whale {
+    background-color: navy;
+    color: white;
+}
+
+.whale {
+    padding: 20px;
+}
+
+.whale h2{
+    font-size: 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
